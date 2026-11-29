@@ -4,7 +4,7 @@ High school student in Greenville, SC who enjoys problem-solving and exploring c
 
 ## Current Focus
 - CTF training (picoCTF, Hack The Box, TryHackMe)
-- Competitive programming and mathematics (USACO, AMC/AIME preparation)
+- Competitive programming and mathematics (USACO, AMC/AIME)
 - Linux, networking, and core security fundamentals
 - Building, upgrading, and hosting The Morning Run Club website
 
